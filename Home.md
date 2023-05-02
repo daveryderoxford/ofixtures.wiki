@@ -1,4 +1,4 @@
-# OFixtures WIKI
+# OFixtures Wiki
 
 OFixtures is an open source application to help people find orienteering and related fixtures. 
 
