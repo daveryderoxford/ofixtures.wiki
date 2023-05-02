@@ -1,4 +1,4 @@
-# Comparison between fixture location visualisations comparisons
+# Comparison between fixture location visualisations
 This page presents a (biased) comparison of fixture maps and grids for ofixtures, BOF website and Ollie O'Brians fixture page (that was the inspiration for OFixtures. 
 
 ## Map
