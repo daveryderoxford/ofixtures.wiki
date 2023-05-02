@@ -2,7 +2,7 @@
 
 OFixtures is an open source application to help people find orienteering and related fixtures. 
 
-The live website is at [www.ofixtures.co.uk](www.ofixtures.co.uk).
+The live website is at [www.ofixtures.co.uk](https://www.ofixtures.co.uk).
 
 You may want to consider using OFixtures as it provides:  
 * Powerful location-based filtering to find local events of interest see [comparison](comparisons). 
