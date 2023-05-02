@@ -13,16 +13,13 @@ Click on image to view full sized version
 
 
 ## Grid
-The grids of filtered fixtures are shown below.  
+Grids of filtered fixtures are shown below.    The BOF fixtures only supports a single distance filter, independent of event level.  This is set at 50miles.
+Points to note are:
+1. Ollie O'Brians page contains several remote local events where no exact location is available. In OFixtures these are filtered using Google  search on area and nominal location for club as a final default.  BF page also appears to use a default location for club. 
+2. BOF only has a single fixed filter, independent of event grade.   This means  major events some distance away are not shown. 
 
 | OFixtures        | BOF           | Ollie O'Brien  |
 | :----:        |    :----:   |          :----:  |
 | <a href=https://user-images.githubusercontent.com/11319055/235646129-bb2eb338-7214-4f29-abe0-f5ede02f012d.png> ![ofixtures_grid](https://user-images.githubusercontent.com/11319055/235646129-bb2eb338-7214-4f29-abe0-f5ede02f012d.png) </a> | <a href=https://user-images.githubusercontent.com/11319055/235646177-d2337e16-6e06-42aa-bca8-c163a57b0ad2.png> ![BOF_grid](https://user-images.githubusercontent.com/11319055/235646177-d2337e16-6e06-42aa-bca8-c163a57b0ad2.png) </a>| <a href=https://user-images.githubusercontent.com/11319055/235646164-38fd7ed9-f24a-4b0a-a80b-981e87c7515d.png> ![ollie_grid](https://user-images.githubusercontent.com/11319055/235646164-38fd7ed9-f24a-4b0a-a80b-981e87c7515d.png) </a> |
 
 Click on image to view full sized version
-
-Note are:
-1.  Additional 
-2.  BOF grid is 
-
- 
