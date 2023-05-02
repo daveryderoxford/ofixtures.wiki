@@ -3,6 +3,7 @@ This page presents a (biased) comparison of fixture maps and grids for ofixtures
 
 ## Map
 The images below show maps of unfiltered BOF fixtures.  
+
 Additional fixtures displayed by OFixtures are principally as a result of using Google search on area/nearest town to associate a location to the event. This has proved surprisingly accurate/reliable once the club location was used to identify the best search result and weed-out false positives.  
 
 | OFixtures        | BOF           | Ollie O'Brian  |
@@ -14,6 +15,7 @@ Click on image to view full sized version
 
 ## Grid
 Grids of filtered fixtures are shown below.    The BOF fixtures only supports a single distance filter, independent of event level.  This is set at 50miles.
+
 Points to note are:
 1. Ollie O'Brians page contains several remote local events where no exact location is available. In OFixtures these are filtered using Google  search on area and nominal location for club as a final default.  BF page also appears to use a default location for club. 
 2. BOF only has a single fixed filter, independent of event grade.   This means  major events some distance away are not shown. 
