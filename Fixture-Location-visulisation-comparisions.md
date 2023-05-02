@@ -7,7 +7,7 @@ Additional fixtures displayed by OFixtures are principally as a result of using 
 
 | OFixtures        | BOF           | Ollie O'Brian  |
 | :----:        |    :----:   |          :----:  |
-| ![ofixtures_map](https://user-images.githubusercontent.com/11319055/235642799-73875c1e-8cbd-4181-a479-0e920bbc70ee.png)  | ![BOF_map](https://user-images.githubusercontent.com/11319055/235645083-1a287b2a-d43f-414c-8d46-622f7c6828d1.png) | ![ollie_map](https://user-images.githubusercontent.com/11319055/235644994-ba946a5f-70b3-4fba-a7c7-3ae1dcce9b74.png)
+| <a href=https://user-images.githubusercontent.com/11319055/235642799-73875c1e-8cbd-4181-a479-0e920bbc70ee.png> ![ofixtures_map](https://user-images.githubusercontent.com/11319055/235642799-73875c1e-8cbd-4181-a479-0e920bbc70ee.png) </a> | <a href=https://user-images.githubusercontent.com/11319055/235645083-1a287b2a-d43f-414c-8d46-622f7c6828d1.png> ![BOF_map](https://user-images.githubusercontent.com/11319055/235645083-1a287b2a-d43f-414c-8d46-622f7c6828d1.png) </a> | <a href=https://user-images.githubusercontent.com/11319055/235644994-ba946a5f-70b3-4fba-a7c7-3ae1dcce9b74.png> ![ollie_map](https://user-images.githubusercontent.com/11319055/235644994-ba946a5f-70b3-4fba-a7c7-3ae1dcce9b74.png) </a>
 
 
 ## Grid
