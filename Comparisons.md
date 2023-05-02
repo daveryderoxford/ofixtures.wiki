@@ -1,5 +1,5 @@
 # Comparison between fixture location visualisations
-This page presents a (biased) comparison of fixture maps and grids for ofixtures, BOF website and Ollie O'Brians fixture page (that was the inspiration for OFixtures. 
+This page presents a (biased) comparison of fixture maps and grids for ofixtures, BOF website and Ollie O'Brians fixture page (that was the inspiration for OFixtures). 
 
 ## Map
 The images below show maps of unfiltered BOF fixtures.  
@@ -14,11 +14,11 @@ Click on image to view full sized version
 
 
 ## Grid
-Grids of filtered fixtures are shown below.    The BOF fixtures only supports a single distance filter, independent of event level.  This is set at 50miles.
+Grids of filtered fixtures are shown below.    The BOF fixtures only supports a single distance filter, independent of event level.  This is set at 50 miles.
 
 Points to note are:
-1. Ollie O'Brians page contains several remote local events where no exact location is available. In OFixtures these are filtered using Google  search on area and nominal location for club as a final default.  BF page also appears to use a default location for club. 
-2. BOF only has a single fixed filter, independent of event grade.   This means  major events some distance away are not shown. 
+1. Ollie O'Brians page contains several remote local events where no exact location is available. In OFixtures these are filtered using Google  search on area and nominal location for club as a final default.  BOF page also appears to use a default location for club. 
+2. BOF only has a single fixed filter, independent of event grade.  This means  major events some distance away are not shown. 
 
 | OFixtures        | BOF           | Ollie O'Brien  |
 | :----:        |    :----:   |          :----:  |
