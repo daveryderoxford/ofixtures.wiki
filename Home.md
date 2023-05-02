@@ -1,16 +1,22 @@
 # OFixtures WIKI
 
-Orienteering fixture browsing.  
+OFixtures is an open source application to help people find orienteering and related fixtures. 
 
-## Key features
+You may want to consider using OFixtures as provides:  
+* Powerful location-based filtering to find local events of interest
+* Easy access to information to decide (OS and Google maps,  Previous OMaps of the area etc). 
+* Mark fixtures of interest so you don't miss them.
+
+It currently only support BOF fixtures.  Work is in progress to bring in other events that may be on interest to orienteers (MBO, mountain marathons, international events etc). 
+
+## Functionality in detail 
 
 ### Fixture information
-* Maps and grid/list view of events BOF fixtures
-* Event location from  grid references, postcode or google search on area
-* OS maps on mobile and desktop 
-* Google maps and directions
+* Linked map and grid/list view of fixturess
+* Event location from grid references, postcode, Google search on area, or nominal club location
 * Routegadget maps for the area 
-* Add event to google calander
+* Google, Ordnance survey and What3Words maps 
+* Add event to calendar (Google)
 
 ### Search/Filtering
 Fixture filtering based on:
@@ -24,11 +30,8 @@ Fixture filtering based on:
 
 ### Application 
 * Optimised for desktop and mobile
-* Fixture data avalaible offline
+* Fixture data available offline
 
 ### In preparation
-* Manually added events (Army league, Mounain marathons and )
+* Manually added events (Army league, Mountain marathons and MBO fixtures)
 * Support for event series league/multiday. 
-
-
-
