@@ -3,7 +3,7 @@
 OFixtures is an open source application to help people find orienteering and related fixtures. 
 
 You may want to consider using OFixtures as provides:  
-* Powerful location-based filtering to find local events of interest see [comparison](Fixture Location visulisation comparisons) . 
+* Powerful location-based filtering to find local events of interest see [comparison](comparisons). 
 * Easy access to information to decide (OS and Google maps,  Previous OMaps of the area etc). 
 * Mark fixtures of interest so you don't miss them.
 
