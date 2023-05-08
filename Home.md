@@ -28,12 +28,12 @@ Fixture filtering based on:
 
 ### User functionality
 * Mark 'liked' events of interest
-* Map reservation/entry for local events  
 
 ### Application 
 * Optimised for desktop and mobile
 * Fixture data available offline
 
 ### In preparation
-* Manually added events (Army league, Mountain marathons and MBO fixtures)
-* Support for event series league/multiday. 
+* Additional event sources (MBO/Army/Mountain marathons)
+* Support for event series league/multiday
+* Map reservation/entry for local events
