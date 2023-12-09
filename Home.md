@@ -14,11 +14,12 @@ It currently supports BOF fixtures.  Work is in progress to bring in other event
 ## Functionality in detail 
 
 ### Fixture information
-* Linked map and grid/list view of fixturess
+* Linked map and grid/list view of fixtures
 * Event location from grid references, postcode, Google search on area, or nominal club location
 * Routegadget maps for the area 
 * Google, Ordnance survey and What3Words maps 
 * Add event to calendar (Google)
+* Support for displaying event series and multi-day events (JK/British etc)
 
 ### Search/Filtering
 Fixture filtering based on:
@@ -33,7 +34,6 @@ Fixture filtering based on:
 * Optimised for desktop and mobile
 * Fixture data available offline
 
-### In preparation
+### Additional events
 * Additional event sources (MBO/Army/Mountain marathons)
-* Support for event series league/multiday
-* Map reservation/entry for local events
+
