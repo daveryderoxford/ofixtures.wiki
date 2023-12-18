@@ -2,8 +2,8 @@
 # Add league/multi-day event
 ### 1. Register
 In the main menu - select 'Login'
-Register either by
-* Selecting 'Create account' to use email/password OR
+Register either by:
+* Selecting 'Create account' to use email/password and then logging in to the newly created account OR
 * Google/facebook to login using third party 
 
 ### 2. Add league
