@@ -6,7 +6,8 @@ The live website is at [www.ofixtures.co.uk](https://www.ofixtures.co.uk).
 
 OFixtures supports:  
 * Powerful location-based filtering to find local events of interest see [comparison](comparisons). 
-* Easy access to the information you need to decide to attend an event (OS and Google maps,  Previous O Maps of the area, club website). 
+* Easy access to the information you need to decide to attend an event (OS and Google maps,  Previous O Maps of the area, club website).
+* Enter event directly from OFixtures 
 * Mark fixtures of interest so you don't miss them.
 
 It currently supports BOF fixtures.  Work is in progress to bring in other events that may be on interest to orienteers (MBO, mountain marathons, international events etc). 
@@ -29,6 +30,9 @@ Fixture filtering based on:
 
 ### User functionality
 * Mark 'liked' events of interest
+
+### Entries
+Enter events registered with Racesignup, Fabian4 and SIEntries</li>
 
 ### Application 
 * Optimised for desktop and mobile
